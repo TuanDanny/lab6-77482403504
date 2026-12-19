@@ -27,15 +27,16 @@ Ho ten: Le Hong An  MSSV: 77482403504
 | Hold worst slack (ns) | 0.1033 (goc `min_ff_n40C_1v95`) |
 | So vi pham setup / hold | 0 / 0 |
 
-Thu chu ky ngan (CLOCK_PERIOD = .... ns):
+Thu chu ky ngan (CLOCK_PERIOD = 3 ns):
 
 | Chi so | Gia tri |
 |---|---|
-| Setup worst slack (ns) | |
-| So vi pham setup | |
-| Goc PVT xau nhat (setup) | |
+| Setup worst slack (ns) | -2.7164 |
+| So vi pham setup | 256 (tong cac goc; 84 duong vi pham o `max_ss_100C_1v60`) |
+| Goc PVT xau nhat (setup) | `max_ss_100C_1v60` |
 
 - Tan so toi da uoc luong (MHz): 148.88 MHz (chu ky nho nhat uoc luong ≈ `20 - 13.2830 = 6.7170` ns; `1000 / 6.7170 ≈ 148.88` MHz)
+- Nhan xet doi dien tich lay toc do: So voi ban 20 ns (735 cell, dien tich cell 5793.06 um^2), ban 3 ns tang len 840 cell (+105 cell) va 7100.56 um^2 (+1307.50 um^2, +22.6%) do cong cu upsize cell lon hon va chen them buffer (`222` timing repair buffer) de co dat timing.
 
 ## Buoc 5 - Layout
 
