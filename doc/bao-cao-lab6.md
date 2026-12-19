@@ -39,12 +39,12 @@ Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 
 ## Buoc 5 - Layout
 
-- Kich thuoc die (um x um):
-- Mo ta ngan: cell dat o dau, duong nguon, cay clock:
+- Kich thuoc die (um x um): 113.935 um x 124.655 um (tu `DIEAREA ( 0 0 ) ( 113935 124655 )`, dien tich `113.935 * 124.655 = 14202.57 um^2`, khop `design__die__area = 14202.6 um^2`)
+- Mo ta ngan: cell dat o dau, duong nguon, cay clock: Cac cong I/O (`clk`, `rst`, `req_valid`, `req_ready`, `resp_valid`, `resp_ready`, `a`, `b`, `p`) dat doc 4 bien die; vung core co 37 hang cell chuan (`ROW`) xep ngang deu chua cell logic, 87 flip-flop `sky130_fd_sc_hd__dfxtp_1`, 136 tap cell va decap/fill cell. Luoi nguon (PDN) gom duong `VPWR`/`VGND` tren `met1` chay ngang doc moi hang cell ket hop cac dai nguon lon tren `met4` (va `met2`/`met3`). Day tin hieu dung `li1`, `met1`, `met3` chu yeu di ngang va `met2` chu yeu di doc. Cay clock (CTS) gom 9 `clock_buffer` va 7 `clock_inverter` phan phoi xung `clk` toi 87 flip-flop. Anh layout luu o `doc/layout.png`.
 
 ## Buoc 6 - DRC va LVS
 
-- So loi DRC Magic:
-- So loi DRC KLayout:
-- Dong ket luan cua Netgen LVS:
-- So vi pham antenna:
+- So loi DRC Magic: 0 (`magic__drc_error__count = 0`; `route__drc_errors = 0`)
+- So loi DRC KLayout: 0 (`klayout__drc_error__count = 0`)
+- Dong ket luan cua Netgen LVS: `Circuits match uniquely.` (607 devices va 637 nets khop giua layout va netlist)
+- So vi pham antenna: 0 (`antenna__violating__nets = 0`, `antenna__violating__pins = 0`, `route__antenna_violation__count = 0`)
